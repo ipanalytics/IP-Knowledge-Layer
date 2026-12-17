@@ -1,13 +1,13 @@
-# IP Knowledge Layer data-20261217-134137Z
+# IP Knowledge Layer data-20261217-222522Z
 
-Automated data release generated at `2026-12-17T13:41:37Z`.
+Automated data release generated at `2026-12-17T22:25:22Z`.
 
-GitHub Release: [data-20261217-134137Z](https://github.com/ipanalytics/IP-Knowledge-Layer/releases/tag/data-20261217-134137Z)
+GitHub Release: [data-20261217-222522Z](https://github.com/ipanalytics/IP-Knowledge-Layer/releases/tag/data-20261217-222522Z)
 
 ## Highlights
 
-- 142,599 normalized knowledge records
-- 142,599 prefix records
+- 142,626 normalized knowledge records
+- 142,626 prefix records
 - 0 ASN signals
 - 12 sources
 - 1 collector errors
@@ -44,9 +44,9 @@ curl -fsSLO "$BASE/cidr-tags.txt"
 
 | Layer | Records |
 |---|---:|
-| `hosting-cloud` | 96,858 |
+| `hosting-cloud` | 96,860 |
 | `satellite-internet` | 25,013 |
-| `anonymity` | 11,978 |
+| `anonymity` | 12,003 |
 | `crawler-bot` | 8,750 |
 
 ## Top Providers
@@ -54,9 +54,9 @@ curl -fsSLO "$BASE/cidr-tags.txt"
 | Provider | Records |
 |---|---:|
 | Azure | 68,590 |
-| AWS | 17,977 |
+| AWS | 17,979 |
 | starlink | 16,235 |
-| Tor | 11,978 |
+| Tor | 12,003 |
 | GitHub | 7,807 |
 | viasat | 5,051 |
 | Amazon | 3,131 |
@@ -70,8 +70,8 @@ curl -fsSLO "$BASE/cidr-tags.txt"
 |---|---:|
 | `azure` | 68,590 |
 | `sat-geoip` | 25,013 |
-| `aws` | 17,977 |
-| `tor-radar` | 11,978 |
+| `aws` | 17,979 |
+| `tor-radar` | 12,003 |
 | `crawler-scope` | 8,750 |
 | `github-meta` | 7,807 |
 | `gcp-cloud` | 1,169 |
