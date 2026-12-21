@@ -308,4 +308,5 @@ python3 scripts/update.py
 
 ## Лицензия
 
-CC0-1.0. См. `LICENSE`.
+MITNC-1.0 (MIT + No Claude) — полный текст в [`LICENSE`](./LICENSE). Сторонние данные и источники сохраняют свои условия.
+

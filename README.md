@@ -40,10 +40,10 @@ satellite internet provider, or a VPN-adjacent ASN signal.
 <!-- IPKL_SUMMARY_START -->
 | Metric | Value |
 |---|---:|
-| Updated | `2026-12-21T16:04:09Z` |
-| Release | [data-20261221-160409Z](https://github.com/ipanalytics/IP-Knowledge-Layer/releases/tag/data-20261221-160409Z) |
-| Records | 142,400 |
-| Prefix records | 142,400 |
+| Updated | `2026-12-21T06:10:57Z` |
+| Release | [data-20261221-061057Z](https://github.com/ipanalytics/IP-Knowledge-Layer/releases/tag/data-20261221-061057Z) |
+| Records | 142,392 |
+| Prefix records | 142,392 |
 | ASN signals | 0 |
 | Sources | 12 |
 | Collector errors | 1 |
@@ -51,16 +51,16 @@ satellite internet provider, or a VPN-adjacent ASN signal.
 | Layer | Records |
 |---|---:|
 | `hosting-cloud` | 96,875 |
-| `satellite-internet` | 25,025 |
-| `anonymity` | 11,750 |
+| `satellite-internet` | 25,019 |
+| `anonymity` | 11,748 |
 | `crawler-bot` | 8,750 |
 
 | Top Provider | Records |
 |---|---:|
 | Azure | 68,590 |
 | AWS | 17,990 |
-| starlink | 16,245 |
-| Tor | 11,750 |
+| starlink | 16,239 |
+| Tor | 11,748 |
 | GitHub | 7,811 |
 <!-- IPKL_SUMMARY_END -->
 
@@ -325,4 +325,5 @@ knowledge layer with source provenance, tags, and confidence.
 
 ## License
 
-CC0-1.0. See `LICENSE`.
+MITNC-1.0 (MIT + No Claude) — see [`LICENSE`](./LICENSE) for the full text. Third-party data and upstream sources keep their own terms.
+
