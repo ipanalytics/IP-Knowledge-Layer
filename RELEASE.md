@@ -1,8 +1,8 @@
-# IP Knowledge Layer data-20261220-215314Z
+# IP Knowledge Layer data-20261221-061057Z
 
-Automated data release generated at `2026-12-20T21:53:14Z`.
+Automated data release generated at `2026-12-21T06:10:57Z`.
 
-GitHub Release: [data-20261220-215314Z](https://github.com/ipanalytics/IP-Knowledge-Layer/releases/tag/data-20261220-215314Z)
+GitHub Release: [data-20261221-061057Z](https://github.com/ipanalytics/IP-Knowledge-Layer/releases/tag/data-20261221-061057Z)
 
 ## Highlights
 

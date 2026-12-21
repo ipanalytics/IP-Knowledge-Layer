@@ -40,8 +40,8 @@ satellite internet provider, or a VPN-adjacent ASN signal.
 <!-- IPKL_SUMMARY_START -->
 | Metric | Value |
 |---|---:|
-| Updated | `2026-12-20T21:53:14Z` |
-| Release | [data-20261220-215314Z](https://github.com/ipanalytics/IP-Knowledge-Layer/releases/tag/data-20261220-215314Z) |
+| Updated | `2026-12-21T06:10:57Z` |
+| Release | [data-20261221-061057Z](https://github.com/ipanalytics/IP-Knowledge-Layer/releases/tag/data-20261221-061057Z) |
 | Records | 142,392 |
 | Prefix records | 142,392 |
 | ASN signals | 0 |
