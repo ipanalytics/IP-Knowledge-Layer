@@ -40,27 +40,27 @@ satellite internet provider, or a VPN-adjacent ASN signal.
 <!-- IPKL_SUMMARY_START -->
 | Metric | Value |
 |---|---:|
-| Updated | `2026-12-22T14:31:19Z` |
-| Release | [data-20261222-143119Z](https://github.com/ipanalytics/IP-Knowledge-Layer/releases/tag/data-20261222-143119Z) |
-| Records | 142,519 |
-| Prefix records | 142,519 |
+| Updated | `2026-12-22T23:29:39Z` |
+| Release | [data-20261222-232939Z](https://github.com/ipanalytics/IP-Knowledge-Layer/releases/tag/data-20261222-232939Z) |
+| Records | 142,440 |
+| Prefix records | 142,440 |
 | ASN signals | 0 |
 | Sources | 12 |
 | Collector errors | 1 |
 
 | Layer | Records |
 |---|---:|
-| `hosting-cloud` | 96,955 |
+| `hosting-cloud` | 96,954 |
 | `satellite-internet` | 25,049 |
-| `anonymity` | 11,765 |
+| `anonymity` | 11,687 |
 | `crawler-bot` | 8,750 |
 
 | Top Provider | Records |
 |---|---:|
 | Azure | 68,668 |
-| AWS | 17,992 |
+| AWS | 17,991 |
 | starlink | 16,270 |
-| Tor | 11,765 |
+| Tor | 11,687 |
 | GitHub | 7,811 |
 <!-- IPKL_SUMMARY_END -->
 
