@@ -1,16 +1,16 @@
-# IP Knowledge Layer data-20261226-063249Z
+# IP Knowledge Layer data-20261226-133912Z
 
-Automated data release generated at `2026-12-26T06:32:49Z`.
+Automated data release generated at `2026-12-26T13:39:12Z`.
 
-GitHub Release: [data-20261226-063249Z](https://github.com/ipanalytics/IP-Knowledge-Layer/releases/tag/data-20261226-063249Z)
+GitHub Release: [data-20261226-133912Z](https://github.com/ipanalytics/IP-Knowledge-Layer/releases/tag/data-20261226-133912Z)
 
 ## Highlights
 
-- 108,530 normalized knowledge records
-- 108,530 prefix records
+- 142,320 normalized knowledge records
+- 142,320 prefix records
 - 0 ASN signals
-- 10 sources
-- 3 collector errors
+- 12 sources
+- 1 collector errors
 
 ## Files To Pull
 
@@ -45,7 +45,9 @@ curl -fsSLO "$BASE/cidr-tags.txt"
 | Layer | Records |
 |---|---:|
 | `hosting-cloud` | 97,019 |
-| `anonymity` | 11,511 |
+| `satellite-internet` | 25,037 |
+| `anonymity` | 11,514 |
+| `crawler-bot` | 8,750 |
 
 ## Top Providers
 
@@ -53,21 +55,24 @@ curl -fsSLO "$BASE/cidr-tags.txt"
 |---|---:|
 | Azure | 68,668 |
 | AWS | 17,997 |
-| Tor | 11,511 |
+| starlink | 16,257 |
+| Tor | 11,514 |
 | GitHub | 7,811 |
+| viasat | 5,050 |
+| Amazon | 3,131 |
+| The Trade Desk | 2,615 |
 | Oracle Cloud | 1,180 |
 | Google Cloud | 1,169 |
-| Google | 148 |
-| Fastly | 24 |
-| Cloudflare | 22 |
 
 ## Sources
 
 | Source | Records |
 |---|---:|
 | `azure` | 68,668 |
+| `sat-geoip` | 25,037 |
 | `aws` | 17,997 |
-| `tor-radar` | 11,511 |
+| `tor-radar` | 11,514 |
+| `crawler-scope` | 8,750 |
 | `github-meta` | 7,811 |
 | `oracle-cloud` | 1,180 |
 | `gcp-cloud` | 1,169 |
@@ -80,8 +85,6 @@ curl -fsSLO "$BASE/cidr-tags.txt"
 
 | Collector | Error |
 |---|---|
-| `collect_crawler_scope` | `HTTP Error 503: Backend.max_conn reached` |
-| `collect_sat_geoip` | `HTTP Error 503: Backend.max_conn reached` |
 | `collect_vpn_asn` | `local VPN ASN summary not found; skipped in standalone runs` |
 
 ## Notes
