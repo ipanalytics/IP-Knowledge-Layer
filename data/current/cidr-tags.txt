@@ -135,7 +135,6 @@
 1.179.60.0/23 cloud,datacenter,hosting
 1.179.60.0/23 cloud,datacenter,hosting
 100.1.74.22/32 anonymity-network,tor,tor-middle
-100.12.167.245/32 anonymity-network,tor,tor-middle
 100.2.63.41/32 anonymity-network,tor,tor-guard
 100.20.0.0/14 cloud,datacenter,hosting
 100.20.0.0/14 cloud,datacenter,hosting
@@ -2462,7 +2461,7 @@
 107.172.111.164/32 anonymity-network,tor,tor-exit
 107.172.114.88/32 anonymity-network,tor,tor-exit
 107.172.125.210/32 anonymity-network,tor,tor-exit
-107.172.127.242/32 anonymity-network,tor,tor-guard
+107.172.127.242/32 anonymity-network,tor,tor-middle
 107.172.128.174/32 anonymity-network,tor,tor-guard
 107.172.151.248/32 anonymity-network,tor,tor-middle
 107.172.157.34/32 anonymity-network,tor,tor-middle
@@ -2551,6 +2550,7 @@
 107.20.255.194/32 ai,ai-crawler,bot,crawler
 107.20.42.162/32 bot,crawler,fetcher
 107.208.159.58/32 anonymity-network,tor,tor-guard
+107.208.159.58/32 anonymity-network,tor,tor-middle
 107.21.114.117/32 bot,crawler,fetcher
 107.21.171.94/32 ai,ai-crawler,bot,crawler
 107.21.229.211/32 bot,crawler,fetcher
@@ -2845,8 +2845,16 @@
 109.228.38.48/32 anonymity-network,tor,tor-guard
 109.228.55.139/32 anonymity-network,tor,tor-middle
 109.230.236.194/32 anonymity-network,tor,tor-middle
+109.234.74.119/32 anonymity-network,tor,tor-exit
+109.234.74.151/32 anonymity-network,tor,tor-exit
+109.234.74.195/32 anonymity-network,tor,tor-exit
+109.234.74.24/32 anonymity-network,tor,tor-exit
+109.234.74.28/32 anonymity-network,tor,tor-exit
+109.234.74.32/32 anonymity-network,tor,tor-exit
+109.234.74.84/32 anonymity-network,tor,tor-exit
 109.237.27.11/32 anonymity-network,tor,tor-exit
 109.238.11.6/32 anonymity-network,tor,tor-guard
+109.250.191.160/32 anonymity-network,tor,tor-middle
 109.255.184.38/32 anonymity-network,tor,tor-middle
 109.50.204.24/32 anonymity-network,tor,tor-guard
 109.65.0.28/32 anonymity-network,tor,tor-middle
@@ -4773,7 +4781,7 @@
 13.140.184.141/32 anonymity-network,tor,tor-middle
 13.140.204.107/32 anonymity-network,tor,tor-middle
 13.140.72.12/32 anonymity-network,tor,tor-middle
-13.141.112.174/32 anonymity-network,tor,tor-middle
+13.141.112.174/32 anonymity-network,tor,tor-guard
 13.144.0.0/16 cloud,datacenter,hosting
 13.144.0.0/16 cloud,datacenter,hosting
 13.146.0.0/16 cloud,datacenter,hosting
@@ -10128,7 +10136,7 @@
 141.255.167.132/32 anonymity-network,tor,tor-exit
 141.3.63.26/32 anonymity-network,tor,tor-guard
 141.76.72.140/32 anonymity-network,tor,tor-exit
-141.78.183.240/32 anonymity-network,tor,tor-middle
+141.78.139.70/32 anonymity-network,tor,tor-middle
 141.79.10.16/32 anonymity-network,tor,tor-guard
 141.8.0.0/16 bot,crawler,search
 141.94.142.147/32 anonymity-network,tor,tor-guard
@@ -10150,6 +10158,7 @@
 142.0.119.0/24 bgp_announced,bgp_only,deep_space,nasa,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,space_agency_telemetry
 142.0.160.0/21 cloud,datacenter,hosting
 142.11.201.90/32 anonymity-network,tor,tor-middle
+142.114.247.79/32 anonymity-network,tor,tor-middle
 142.126.185.101/32 anonymity-network,tor,tor-guard
 142.129.201.100/32 anonymity-network,tor,tor-middle
 142.132.151.131/32 anonymity-network,tor,tor-guard
@@ -11343,7 +11352,7 @@
 146.103.42.243/32 anonymity-network,tor,tor-middle
 146.103.43.11/32 anonymity-network,tor,tor-middle
 146.120.8.0/22 bgp_announced,bgp_only,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,telesat
-146.135.100.67/32 anonymity-network,tor,tor-guard
+146.135.100.67/32 anonymity-network,tor,tor-middle
 146.148.0.0/17 google,internet-platform
 146.148.112.0/20 cloud,datacenter,hosting
 146.148.16.0/20 cloud,datacenter,hosting
@@ -11797,6 +11806,7 @@
 149.28.79.140/32 bot,crawler,monitoring
 149.3.170.135/32 anonymity-network,tor,tor-guard
 149.5.190.60/32 anonymity-network,tor,tor-guard
+149.50.52.197/32 anonymity-network,tor,tor-middle
 149.56.126.142/32 anonymity-network,tor,tor-middle
 149.56.185.255/32 anonymity-network,tor,tor-guard
 149.56.185.56/32 anonymity-network,tor,tor-guard
@@ -22600,8 +22610,6 @@
 176.58.110.66/32 anonymity-network,tor,tor-middle
 176.58.121.177/32 anonymity-network,tor,tor-exit
 176.65.132.212/32 anonymity-network,tor,tor-exit
-176.65.134.21/32 anonymity-network,tor,tor-guard
-176.65.134.21/32 anonymity-network,tor,tor-middle
 176.65.134.37/32 anonymity-network,tor,tor-guard
 176.65.134.79/32 anonymity-network,tor,tor-exit
 176.65.134.8/32 anonymity-network,tor,tor-exit
@@ -22612,7 +22620,6 @@
 176.65.149.210/32 anonymity-network,tor,tor-middle
 176.65.149.213/32 anonymity-network,tor,tor-middle
 176.65.149.96/32 anonymity-network,tor,tor-exit
-176.78.117.143/32 anonymity-network,tor,tor-guard
 176.9.23.30/32 anonymity-network,tor,tor-middle
 176.9.31.88/32 anonymity-network,tor,tor-guard
 176.9.38.121/32 anonymity-network,tor,tor-middle
@@ -22645,7 +22652,6 @@
 178.132.57.0/24 bgp_announced,bgp_only,eutelsat,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
 178.132.58.0/24 bgp_announced,bgp_only,eutelsat,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
 178.132.60.0/22 bgp_announced,bgp_only,geo,hispasat,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
-178.142.239.145/32 anonymity-network,tor,tor-middle
 178.154.0.0/17 bot,crawler,search
 178.156.181.172/32 bot,crawler,monitoring
 178.156.184.20/32 bot,crawler,monitoring
@@ -26835,7 +26841,6 @@
 185.8.40.0/24 bgp_announced,bgp_only,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,viasat
 185.8.41.0/24 bgp_announced,bgp_only,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,viasat
 185.8.42.0/23 bgp_announced,bgp_only,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,viasat
-185.80.192.169/32 anonymity-network,tor,tor-middle
 185.81.188.0/22 bgp_announced,bgp_only,geo_mss,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_research,usap
 185.81.190.0/24 bgp_announced,bgp_only,geo_mss,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_research,usap
 185.81.191.0/24 bgp_announced,bgp_only,geo_mss,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_research,usap
@@ -26884,7 +26889,7 @@
 188.0.64.0/23 bgp_announced,bgp_only,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,viasat
 188.0.66.0/24 bgp_announced,bgp_only,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,viasat
 188.106.5.214/32 anonymity-network,tor,tor-middle
-188.108.208.233/32 anonymity-network,tor,tor-middle
+188.108.210.83/32 anonymity-network,tor,tor-middle
 188.109.186.232/32 anonymity-network,tor,tor-middle
 188.114.96.0/20 cdn,edge,proxy
 188.119.116.151/32 ad-verification,bot,crawler
@@ -26907,7 +26912,6 @@
 188.119.122.43/32 anonymity-network,tor,tor-middle
 188.126.83.38/32 anonymity-network,tor,tor-middle
 188.127.197.42/32 anonymity-network,tor,tor-middle
-188.136.237.216/32 anonymity-network,tor,tor-middle
 188.136.41.88/32 anonymity-network,tor,tor-guard
 188.138.112.60/32 anonymity-network,tor,tor-guard
 188.141.60.190/32 anonymity-network,tor,tor-middle
@@ -27132,7 +27136,7 @@
 189.105.128.0/17 google,internet-platform
 189.106.0.0/15 google,internet-platform
 189.136.182.255/32 anonymity-network,tor,tor-exit
-189.15.93.122/32 anonymity-network,tor,tor-middle
+189.15.79.246/32 anonymity-network,tor,tor-middle
 189.168.246.136/32 anonymity-network,tor,tor-exit
 189.230.132.197/32 anonymity-network,tor,tor-middle
 189.231.184.191/32 anonymity-network,tor,tor-middle
@@ -27937,6 +27941,7 @@
 192.187.3.0/24 anuvu,bgp_announced,bgp_only,mixed_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_service_provider
 192.189.197.0/24 cloud,datacenter,hosting
 192.189.197.0/24 cloud,datacenter,hosting
+192.196.196.210/32 anonymity-network,tor,tor-middle
 192.207.120.0/24 bgp_announced,bgp_only,geo,nbn,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
 192.208.1.65/32 anonymity-network,tor,tor-middle
 192.209.63.213/32 anonymity-network,tor,tor-middle
@@ -28006,7 +28011,7 @@
 192.248.162.156/32 anonymity-network,tor,tor-guard
 192.248.183.161/32 anonymity-network,tor,tor-guard
 192.248.190.113/32 anonymity-network,tor,tor-guard
-192.250.228.72/32 anonymity-network,tor,tor-guard
+192.250.228.72/32 anonymity-network,tor,tor-middle
 192.255.136.54/32 anonymity-network,tor,tor-middle
 192.255.149.253/32 anonymity-network,tor,tor-middle
 192.255.201.6/32 anonymity-network,tor,tor-exit
@@ -28538,7 +28543,6 @@
 194.147.140.101/32 anonymity-network,tor,tor-guard
 194.147.140.102/32 anonymity-network,tor,tor-guard
 194.147.140.106/32 anonymity-network,tor,tor-guard
-194.147.140.106/32 anonymity-network,tor,tor-middle
 194.147.140.107/32 anonymity-network,tor,tor-guard
 194.147.140.110/32 anonymity-network,tor,tor-guard
 194.147.95.193/32 anonymity-network,tor,tor-guard
@@ -28697,9 +28701,8 @@
 195.47.238.176/32 anonymity-network,tor,tor-exit
 195.47.238.177/32 anonymity-network,tor,tor-exit
 195.47.238.50/32 anonymity-network,tor,tor-exit
-195.52.128.221/32 anonymity-network,tor,tor-middle
-195.52.151.8/32 anonymity-network,tor,tor-middle
-195.52.170.17/32 anonymity-network,tor,tor-middle
+195.52.145.126/32 anonymity-network,tor,tor-middle
+195.52.175.133/32 anonymity-network,tor,tor-middle
 195.52.50.72/32 anonymity-network,tor,tor-middle
 195.58.146.226/32 anonymity-network,tor,tor-guard
 195.58.146.70/32 anonymity-network,tor,tor-middle
@@ -28735,6 +28738,7 @@
 197.214.100.0/24 bgp_announced,bgp_only,eutelsat,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
 197.220.120.0/24 bgp_announced,bgp_only,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,space42
 197.234.240.0/22 cdn,edge,proxy
+197.234.40.0/24 bgp_announced,bgp_only,eutelsat,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
 197.234.41.0/24 bgp_announced,bgp_only,eutelsat,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
 197.234.42.0/24 bgp_announced,bgp_only,eutelsat,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
 197.234.43.0/24 bgp_announced,bgp_only,eutelsat,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
@@ -28748,7 +28752,7 @@
 198.140.141.52/32 anonymity-network,tor,tor-guard
 198.144.178.155/32 anonymity-network,tor,tor-exit
 198.164.205.0/24 bgp_announced,bgp_only,leo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_iot,spacex
-198.167.206.197/32 anonymity-network,tor,tor-middle
+198.167.206.242/32 anonymity-network,tor,tor-middle
 198.167.206.248/32 anonymity-network,tor,tor-exit
 198.180.150.9/32 anonymity-network,tor,tor-guard
 198.180.97.0/25 cloud,datacenter,hosting
@@ -29179,6 +29183,7 @@
 2.56.10.36/32 anonymity-network,tor,tor-exit
 2.56.119.122/32 anonymity-network,tor,tor-exit
 2.56.164.157/32 anonymity-network,tor,tor-guard
+2.56.164.171/32 anonymity-network,tor,tor-middle
 2.56.164.75/32 anonymity-network,tor,tor-guard
 2.56.98.121/32 anonymity-network,tor,tor-middle
 2.57.76.128/32 ad-verification,bot,crawler
@@ -46367,6 +46372,7 @@
 2001:41d0:20a:900::7f/128 anonymity-network,tor,tor-guard
 2001:41d0:20a:900::e9/128 anonymity-network,tor,tor-guard
 2001:41d0:24e:fe00::32/128 anonymity-network,tor,tor-middle
+2001:41d0:2:2e67::1/128 anonymity-network,tor,tor-middle
 2001:41d0:2:4fa4::1/128 anonymity-network,tor,tor-exit
 2001:41d0:2:6011::1/128 anonymity-network,tor,tor-middle
 2001:41d0:2:8bd1::1/128 anonymity-network,tor,tor-guard
@@ -46388,6 +46394,7 @@
 2001:41d0:303:b689::1/128 anonymity-network,tor,tor-guard
 2001:41d0:303:d4c8::/128 anonymity-network,tor,tor-guard
 2001:41d0:304:200::2ab0/128 anonymity-network,tor,tor-guard
+2001:41d0:304:200::6211/128 anonymity-network,tor,tor-guard
 2001:41d0:304:200::cea1/128 anonymity-network,tor,tor-guard
 2001:41d0:305:2100::1:25a4/128 anonymity-network,tor,tor-guard
 2001:41d0:305:2100::1:7eeb/128 anonymity-network,tor,tor-guard
@@ -46966,7 +46973,6 @@
 2001:67c:440:f887:194:147:140:101/128 anonymity-network,tor,tor-guard
 2001:67c:440:f887:194:147:140:102/128 anonymity-network,tor,tor-guard
 2001:67c:440:f887:194:147:140:106/128 anonymity-network,tor,tor-guard
-2001:67c:440:f887:194:147:140:106/128 anonymity-network,tor,tor-middle
 2001:67c:440:f887:194:147:140:107/128 anonymity-network,tor,tor-guard
 2001:67c:440:f887:194:147:140:110/128 anonymity-network,tor,tor-guard
 2001:67c:4e8::/48 bot,crawler,social
@@ -47239,7 +47245,7 @@
 2001:9b0:25d:8500::20e/128 anonymity-network,tor,tor-exit
 2001:9b1:9bd0::73/128 anonymity-network,tor,tor-middle
 2001:9b1:9bd0::74/128 anonymity-network,tor,tor-middle
-2001:9e8:1a6a:300:0:dead:beef:cafe/128 anonymity-network,tor,tor-middle
+2001:9e8:1a78:6800:0:dead:beef:cafe/128 anonymity-network,tor,tor-middle
 2001:ac8:40:113:0:1:bf3d:ca1c/128 anonymity-network,tor,tor-middle
 2001:b011:12:d607:a118:2428:3115:3417/128 anonymity-network,tor,tor-middle
 2001:b011:4006:d615::b/128 anonymity-network,tor,tor-exit
@@ -47336,8 +47342,8 @@
 2003:c7:4f2d:c000:2e0:4cff:fea2:8420/128 anonymity-network,tor,tor-middle
 2003:df:6f4c:5005::dead/128 anonymity-network,tor,tor-guard
 2003:e6:726:e200:2ecf:67ff:fe71:a4f5/128 anonymity-network,tor,tor-middle
-2003:e6:972e:c500:66ae:b9fc:e508:bfeb/128 anonymity-network,tor,tor-middle
-2003:e7:2f0d:ec01:be24:11ff:feaa:9ec5/128 anonymity-network,tor,tor-middle
+2003:e6:9738:d500:66ae:b9fc:e508:bfeb/128 anonymity-network,tor,tor-middle
+2003:e9:27ff:2991:f690:eaff:fe02:279a/128 anonymity-network,tor,tor-middle
 2003:e9:d712:5c01:3c3a:92ff:fec1:b4a4/128 anonymity-network,tor,tor-guard
 2003:ea:e7ff:25bb:6cea:6b83:46a7:5d91/128 anonymity-network,tor,tor-middle
 2003:ec:ff1b:ce00:52af:73ff:fe21:af5a/128 anonymity-network,tor,tor-middle
@@ -47347,7 +47353,7 @@
 201.103.18.96/32 anonymity-network,tor,tor-middle
 201.139.205.0/24 bgp_announced,bgp_only,geo_or_multi_orbit,intelsat,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
 201.139.213.0/24 bgp_announced,bgp_only,geo,hispasat,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
-201.189.79.84/32 anonymity-network,tor,tor-middle
+201.189.65.253/32 anonymity-network,tor,tor-middle
 201.213.235.235/32 anonymity-network,tor,tor-exit
 201.219.129.0/24 bgp_announced,bgp_only,geo,hispasat,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
 201.33.0.0/21 bgp_announced,bgp_only,geo,hispasat,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
@@ -48743,7 +48749,6 @@
 211.249.46.24/29 bot,crawler,search
 211.249.46.32/27 bot,crawler,search
 211.249.46.64/26 bot,crawler,search
-212.100.63.119/32 anonymity-network,tor,tor-middle
 212.105.128.0/23 bgp_announced,bgp_only,leo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,spacex
 212.105.128.0/24 bgp_not_announced,geoip_valid,leo,planned_not_announced,pop_present,prefix_only_in_geofeed,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
 212.105.129.0/24 bgp_not_announced,geoip_valid,leo,planned_not_announced,pop_present,prefix_only_in_geofeed,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
@@ -49568,7 +49573,7 @@
 216.73.159.106/32 anonymity-network,tor,tor-middle
 216.73.159.75/32 anonymity-network,tor,tor-exit
 216.73.80.0/20 google,internet-platform
-216.8.149.34/32 anonymity-network,tor,tor-middle
+216.8.149.34/32 anonymity-network,tor,tor-guard
 216.9.225.156/32 anonymity-network,tor,tor-guard
 216.9.228.0/23 bgp_announced,bgp_only,mixed_satellite,omniaccess,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_service_provider
 216.9.230.0/23 bgp_announced,bgp_only,marlink,mixed_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_service_provider
@@ -49637,11 +49642,9 @@
 217.154.227.216/32 anonymity-network,tor,tor-middle
 217.154.23.190/32 anonymity-network,tor,tor-guard
 217.154.4.242/32 anonymity-network,tor,tor-guard
-217.154.40.66/32 anonymity-network,tor,tor-middle
 217.154.51.180/32 anonymity-network,tor,tor-guard
 217.154.58.128/32 anonymity-network,tor,tor-guard
 217.154.59.107/32 anonymity-network,tor,tor-guard
-217.154.62.51/32 anonymity-network,tor,tor-middle
 217.154.63.133/32 anonymity-network,tor,tor-guard
 217.154.67.69/32 anonymity-network,tor,tor-middle
 217.154.74.227/32 anonymity-network,tor,tor-middle
@@ -49679,6 +49682,7 @@
 217.216.113.161/32 anonymity-network,tor,tor-exit
 217.217.227.121/32 anonymity-network,tor,tor-guard
 217.217.47.10/32 anonymity-network,tor,tor-middle
+217.226.48.63/32 anonymity-network,tor,tor-middle
 217.233.178.12/32 anonymity-network,tor,tor-middle
 217.248.244.159/32 anonymity-network,tor,tor-middle
 217.27.164.200/32 anonymity-network,tor,tor-middle
@@ -49714,7 +49718,6 @@
 217.8.198.10/32 anonymity-network,tor,tor-middle
 217.8.198.24/32 anonymity-network,tor,tor-middle
 217.81.88.57/32 anonymity-network,tor,tor-middle
-217.82.97.235/32 anonymity-network,tor,tor-middle
 217.85.164.26/32 anonymity-network,tor,tor-middle
 217.86.157.186/32 anonymity-network,tor,tor-exit
 217.9.19.167/32 bot,crawler,seo
@@ -50899,6 +50902,7 @@
 24.133.173.0/24 bgp_announced,bgp_only,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,turksat
 24.133.174.0/24 bgp_announced,bgp_only,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,turksat
 24.133.175.0/24 bgp_announced,bgp_only,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,turksat
+24.133.176.0/22 bgp_announced,bgp_only,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,turksat
 24.133.18.0/24 bgp_announced,bgp_only,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,turksat
 24.133.180.0/22 bgp_announced,bgp_only,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,turksat
 24.133.184.0/22 bgp_announced,bgp_only,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,turksat
@@ -52824,6 +52828,7 @@
 2600:1700:ef71:65c0::46/128 anonymity-network,tor,tor-middle
 2600:1700:f371:4200:1071:bd5:3d5c:c339/128 anonymity-network,tor,tor-middle
 2600:1702:6aa3:b210::2/128 anonymity-network,tor,tor-guard
+2600:1702:6e60:b560::44/128 anonymity-network,tor,tor-guard
 2600:1900:0:100::/59 bot,crawler,fetcher
 2600:1900:0:10::/64 bot,crawler,fetcher
 2600:1900:0:120::/62 bot,crawler,fetcher
@@ -56879,8 +56884,6 @@
 2602:f81c:9:0:23:188:56:181/128 anonymity-network,tor,tor-guard
 2602:f81c:9:0:23:188:56:182/128 anonymity-network,tor,tor-guard
 2602:f915:0:2ce1::1/128 anonymity-network,tor,tor-exit
-2602:f915:0:7848::1/128 anonymity-network,tor,tor-guard
-2602:f915:0:7848::1/128 anonymity-network,tor,tor-middle
 2602:f915:7:5a6c::1/128 anonymity-network,tor,tor-exit
 2602:f915:e:563e::1/128 anonymity-network,tor,tor-guard
 2602:f92a:220:1f::a/128 anonymity-network,tor,tor-middle
@@ -56969,6 +56972,7 @@
 2602:fe9a:a::/48 bgp_announced,bgp_only,kvh,mixed_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_service_provider
 2602:fea7:e0c:13::7/128 anonymity-network,tor,tor-middle
 2602:ff16:1:10e7::1/128 anonymity-network,tor,tor-middle
+2602:ff16:2:0:1:156:0:1/128 anonymity-network,tor,tor-middle
 2602:ff16:2:1075::1/128 anonymity-network,tor,tor-middle
 2602:ff16:3:0:1:3c0:0:1/128 anonymity-network,tor,tor-middle
 2602:ff16:3:107b::1/128 anonymity-network,tor,tor-middle
@@ -76622,6 +76626,8 @@
 2604:5500:704a:d222::2/128 anonymity-network,tor,tor-middle
 2604:6600:fdc0:1::122/128 bot,crawler,monitoring
 2604:7c00:82:1:0:6668:7ea5:9001/128 anonymity-network,tor,tor-guard
+2604:7c00:82:1:0:6e90:9675:9301/128 anonymity-network,tor,tor-guard
+2604:7c00:82:1:0:74c4:666d:9401/128 anonymity-network,tor,tor-guard
 2604:7c00:82:1:0:797a:c87e:9201/128 anonymity-network,tor,tor-guard
 2604:86c0:4001:b::4067/128 bot,crawler,monitoring
 2604:86c0:5001:e:f::/128 anonymity-network,tor,tor-guard
@@ -85281,6 +85287,7 @@
 2607:9d00:2000:2bb::3e70:6b6a/128 anonymity-network,tor,tor-exit
 2607:9d00:2000:2c7::1c20:8600/128 anonymity-network,tor,tor-middle
 2607:9d00:2000:32e::8266:39b7/128 anonymity-network,tor,tor-exit
+2607:9d00:2000:39::5c/128 anonymity-network,tor,tor-middle
 2607:9d00:2000:56::6b62:82/128 anonymity-network,tor,tor-exit
 2607:9d00:2000:59::81c7:e89d/128 anonymity-network,tor,tor-exit
 2607:9d00:2000:7::6919:b58b/128 anonymity-network,tor,tor-middle
@@ -85888,6 +85895,7 @@
 2803:9810:5180::/41 bgp_announced,bgp_only,leo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,spacex
 2803:9810:5200::/40 announced,bgp_announced,geoip_valid,leo,origin_asn_expected,pop_present,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
 2803:9810:5200::/41 bgp_announced,bgp_only,leo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,spacex
+2803:9810:5280::/41 bgp_announced,bgp_only,leo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,spacex
 2803:9810:5300::/40 announced,bgp_announced,geoip_valid,leo,origin_asn_expected,pop_present,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
 2803:9810:5400::/40 announced,bgp_announced,geoip_valid,leo,origin_asn_expected,pop_present,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
 2803:9810:5500::/40 announced,bgp_announced,geoip_valid,leo,origin_asn_expected,pop_present,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
@@ -85954,6 +85962,8 @@
 2803:9810:b600::/40 announced,bgp_announced,geoip_valid,leo,origin_asn_expected,pop_present,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
 2803:9810:b700::/40 bgp_not_announced,geoip_valid,leo,planned_not_announced,pop_present,prefix_only_in_geofeed,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
 2803:9810:b800::/40 announced,bgp_announced,geoip_valid,leo,origin_asn_expected,pop_present,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
+2803:9810:b800::/41 bgp_announced,bgp_only,leo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,spacex
+2803:9810:b880::/41 bgp_announced,bgp_only,leo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,spacex
 2803:9810:b900::/40 announced,bgp_announced,geoip_valid,leo,origin_asn_expected,pop_present,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
 2803:9810:ba00::/40 announced,bgp_announced,geoip_valid,leo,origin_asn_expected,pop_present,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
 2803:9810:bb00::/40 announced,bgp_announced,geoip_valid,leo,origin_asn_expected,pop_present,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
@@ -85986,7 +85996,7 @@
 2a00:11c0:47:1e7e::/128 anonymity-network,tor,tor-exit
 2a00:11c0:5f:4522:b86e:7fff:fee4:92b6/128 anonymity-network,tor,tor-guard
 2a00:11c0:60:2cf:d8b5:30ff:fe27:f208/128 anonymity-network,tor,tor-guard
-2a00:1210:0:fe::543:cee1/128 anonymity-network,tor,tor-middle
+2a00:1210:0:fe::566:6d1f/128 anonymity-network,tor,tor-middle
 2a00:1398:5:f604:cafe:cafe:cafe:9001/128 anonymity-network,tor,tor-guard
 2a00:13a0:3007:ff::5919:98d7/128 anonymity-network,tor,tor-guard
 2a00:13c0::/32 bgp_announced,bgp_only,esa,mixed_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,space_agency_telemetry
@@ -86235,7 +86245,6 @@
 2a00:ca0::/32 bgp_announced,bgp_only,eutelsat,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
 2a00:d0c0:200:0:b9:1a:9c:8c/128 anonymity-network,tor,tor-middle
 2a00:da00:1800:1a::1/128 anonymity-network,tor,tor-middle
-2a00:da00:1800:36d::1/128 anonymity-network,tor,tor-middle
 2a00:da00:1800:8071::1/128 anonymity-network,tor,tor-middle
 2a00:da00:f201:aa00::1/128 anonymity-network,tor,tor-middle
 2a00:da00:f208:1300::1/128 anonymity-network,tor,tor-guard
@@ -86247,11 +86256,9 @@
 2a00:da00:f424:5b00::1/128 anonymity-network,tor,tor-guard
 2a00:da00:f425:dc00::1/128 anonymity-network,tor,tor-guard
 2a00:da00:f431:100::1/128 anonymity-network,tor,tor-guard
-2a00:da00:f43b:5900::1/128 anonymity-network,tor,tor-middle
 2a00:da00:f441:9800::1/128 anonymity-network,tor,tor-guard
 2a00:da00:f444:2e00::1/128 anonymity-network,tor,tor-guard
 2a00:da00:f447:600::1/128 anonymity-network,tor,tor-guard
-2a00:da00:f447::1/128 anonymity-network,tor,tor-middle
 2a00:da00:f44c:5c00::1/128 anonymity-network,tor,tor-guard
 2a00:da00:f44e:6600::1/128 anonymity-network,tor,tor-guard
 2a00:da00:f460:1100::1/128 anonymity-network,tor,tor-guard
@@ -87765,7 +87772,7 @@
 2a02:2b88:2:87b::1/128 anonymity-network,tor,tor-middle
 2a02:2b88:6:2f0f::c0de:f001/128 anonymity-network,tor,tor-middle
 2a02:2f0e:a10b:a01:be24:11ff:fe60:7ef6/128 anonymity-network,tor,tor-middle
-2a02:3100:b116:3000:4e52:62ff:fea9:96a6/128 anonymity-network,tor,tor-middle
+2a02:3100:a485:af00:4e52:62ff:fea9:96a6/128 anonymity-network,tor,tor-middle
 2a02:418:6017::147/128 anonymity-network,tor,tor-exit
 2a02:418:6017::148/128 anonymity-network,tor,tor-exit
 2a02:4780:28:fb8f::1/128 anonymity-network,tor,tor-guard
@@ -87965,6 +87972,7 @@
 2a03:4000:31:40:c48f:36ff:fec9:eaf6/128 anonymity-network,tor,tor-guard
 2a03:4000:31:9c6::1/128 anonymity-network,tor,tor-guard
 2a03:4000:32:1ea:846f:81ff:fe5a:8073/128 anonymity-network,tor,tor-guard
+2a03:4000:32:211::1/128 anonymity-network,tor,tor-guard
 2a03:4000:32:7d3:18f1:1dff:fe25:dc29/128 anonymity-network,tor,tor-middle
 2a03:4000:33:1ba:44af:cbff:fe0c:e975/128 anonymity-network,tor,tor-guard
 2a03:4000:33:1c8::13/128 anonymity-network,tor,tor-guard
@@ -87973,7 +87981,7 @@
 2a03:4000:33:6c:346d:daff:fef4:10de/128 anonymity-network,tor,tor-guard
 2a03:4000:34:1d7:e815:a2ff:fed3:2025/128 anonymity-network,tor,tor-guard
 2a03:4000:34:59c:9001::9001/128 anonymity-network,tor,tor-middle
-2a03:4000:35:12f::1/128 anonymity-network,tor,tor-middle
+2a03:4000:35:12f::30/128 anonymity-network,tor,tor-middle
 2a03:4000:37:1fc:487b:b7ff:fe13:839b/128 anonymity-network,tor,tor-guard
 2a03:4000:37:3:e842:2ff:feb9:c49c/128 anonymity-network,tor,tor-exit
 2a03:4000:37:4c:d4de:c1ff:fe31:7d1f/128 anonymity-network,tor,tor-middle
@@ -88029,6 +88037,7 @@
 2a03:4000:66:15:18a0:6bff:fe90:3147/128 anonymity-network,tor,tor-exit
 2a03:4000:66:bf::11e8/128 anonymity-network,tor,tor-middle
 2a03:4000:66:d0e::1/128 anonymity-network,tor,tor-guard
+2a03:4000:67:11a:48e6:ddff:fe82:4760/128 anonymity-network,tor,tor-guard
 2a03:4000:67:d1a::1/128 anonymity-network,tor,tor-guard
 2a03:4000:68:6a:8435:5aff:feae:322e/128 anonymity-network,tor,tor-guard
 2a03:4000:68:c73::/128 anonymity-network,tor,tor-guard
@@ -88215,6 +88224,7 @@
 2a04:3543:1000:2310:6c6c:c2ff:fe58:77ad/128 anonymity-network,tor,tor-middle
 2a04:3544:1000:1510:2868:4eff:fe13:3fd7/128 anonymity-network,tor,tor-middle
 2a04:3545:1000:720:4cfe:77ff:fe91:452d/128 anonymity-network,tor,tor-middle
+2a04:4540:6a25:9201:be24:11ff:fe6c:ebc6/128 anonymity-network,tor,tor-middle
 2a04:49c0::/32 bgp_announced,bgp_only,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,telespazio
 2a04:4e40::/32 cdn,edge
 2a04:4e42::/31 cdn,edge
@@ -90273,7 +90283,6 @@
 2a14:1d00:0:1::af9/128 anonymity-network,tor,tor-middle
 2a14:1ec7:101a:f799::1/128 anonymity-network,tor,tor-middle
 2a14:1ec7:108b:2e3e::1/128 anonymity-network,tor,tor-middle
-2a14:1ec7:10bf:4f35::1/128 anonymity-network,tor,tor-middle
 2a14:1ec7:f710:33df::1/128 anonymity-network,tor,tor-guard
 2a14:1ec7:f710:eb44::1/128 anonymity-network,tor,tor-exit
 2a14:1ec7:f740:7::a/128 anonymity-network,tor,tor-exit
@@ -90334,6 +90343,13 @@
 2a14:c380:691:226f::1/128 anonymity-network,tor,tor-exit
 2a14:c380:6f1:aaa::1/128 anonymity-network,tor,tor-exit
 2a14:c380:6f2:fbcf::1/128 anonymity-network,tor,tor-exit
+2a14:c380:6f6:cfd::1/128 anonymity-network,tor,tor-exit
+2a14:c380:6f6:cfd::2/128 anonymity-network,tor,tor-exit
+2a14:c380:6f6:cfd::3/128 anonymity-network,tor,tor-exit
+2a14:c380:6f6:cfd::4/128 anonymity-network,tor,tor-exit
+2a14:c380:6f6:cfd::5/128 anonymity-network,tor,tor-exit
+2a14:c380:6f6:cfd::6/128 anonymity-network,tor,tor-exit
+2a14:c380:6f6:cfd::7/128 anonymity-network,tor,tor-exit
 2a14:c380:90:15:66:75:6d:6f/128 anonymity-network,tor,tor-exit
 2a14:c380:90:18::a/128 anonymity-network,tor,tor-middle
 2a14:c380:90:20::a/128 anonymity-network,tor,tor-middle
@@ -90344,6 +90360,10 @@
 2a14:c380:d70:1b::a/128 anonymity-network,tor,tor-exit
 2a14:c380:d70:2b::a/128 anonymity-network,tor,tor-middle
 2a14:c380:d70:3c::a/128 anonymity-network,tor,tor-middle
+2a14:c380:d70:52::a/128 anonymity-network,tor,tor-exit
+2a14:c380:d70:52::b/128 anonymity-network,tor,tor-exit
+2a14:c380:d70:52::c/128 anonymity-network,tor,tor-exit
+2a14:c380:d70:52::d/128 anonymity-network,tor,tor-exit
 2a14:c380:d70:5::a/128 anonymity-network,tor,tor-middle
 2a14:c380:d70:8b::a/128 anonymity-network,tor,tor-middle
 2a14:c380:d70:8d::a/128 anonymity-network,tor,tor-exit
@@ -92192,7 +92212,6 @@
 31.58.214.63/32 anonymity-network,tor,tor-guard
 31.58.216.15/32 anonymity-network,tor,tor-exit
 31.59.129.146/32 anonymity-network,tor,tor-middle
-31.59.129.158/32 anonymity-network,tor,tor-middle
 31.70.139.142/32 anonymity-network,tor,tor-guard
 31.70.169.154/32 anonymity-network,tor,tor-guard
 31.70.82.141/32 anonymity-network,tor,tor-middle
@@ -106684,11 +106703,15 @@
 45.132.75.163/32 anonymity-network,tor,tor-middle
 45.133.73.108/32 anonymity-network,tor,tor-middle
 45.133.73.14/32 anonymity-network,tor,tor-exit
+45.133.73.18/32 anonymity-network,tor,tor-exit
 45.133.73.184/32 anonymity-network,tor,tor-exit
 45.133.73.186/32 anonymity-network,tor,tor-middle
 45.133.73.191/32 anonymity-network,tor,tor-middle
 45.133.73.192/32 anonymity-network,tor,tor-middle
 45.133.73.214/32 anonymity-network,tor,tor-middle
+45.133.73.217/32 anonymity-network,tor,tor-exit
+45.133.73.218/32 anonymity-network,tor,tor-exit
+45.133.73.219/32 anonymity-network,tor,tor-exit
 45.133.73.28/32 anonymity-network,tor,tor-exit
 45.133.73.35/32 anonymity-network,tor,tor-exit
 45.133.73.52/32 anonymity-network,tor,tor-middle
@@ -106713,7 +106736,6 @@
 45.137.201.95/32 anonymity-network,tor,tor-guard
 45.137.205.34/32 anonymity-network,tor,tor-exit
 45.137.69.107/32 anonymity-network,tor,tor-exit
-45.137.69.107/32 anonymity-network,tor,tor-middle
 45.137.69.13/32 anonymity-network,tor,tor-exit
 45.137.69.14/32 anonymity-network,tor,tor-guard
 45.137.69.146/32 anonymity-network,tor,tor-exit
@@ -125926,6 +125948,7 @@
 62.16.137.108/32 anonymity-network,tor,tor-middle
 62.163.93.182/32 anonymity-network,tor,tor-middle
 62.164.141.96/32 anonymity-network,tor,tor-exit
+62.166.232.49/32 anonymity-network,tor,tor-middle
 62.168.3.212/32 anonymity-network,tor,tor-middle
 62.178.22.131/32 anonymity-network,tor,tor-guard
 62.182.84.146/32 anonymity-network,tor,tor-exit
@@ -125948,6 +125971,7 @@
 62.238.149.252/32 anonymity-network,tor,tor-middle
 62.241.63.0/32 bot,crawler,seo
 62.244.223.0/24 bgp_announced,bgp_only,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,telespazio
+62.246.40.12/32 anonymity-network,tor,tor-middle
 62.27.240.151/32 anonymity-network,tor,tor-middle
 62.35.4.151/32 anonymity-network,tor,tor-guard
 62.38.144.238/32 anonymity-network,tor,tor-middle
@@ -126196,7 +126220,7 @@
 64.236.93.100/32 bot,crawler,search
 64.237.49.203/32 bot,crawler,monitoring
 64.237.55.3/32 bot,crawler,monitoring
-64.251.255.9/32 anonymity-network,tor,tor-middle
+64.251.255.9/32 anonymity-network,tor,tor-guard
 64.252.100.0/24 cloud,datacenter,hosting
 64.252.100.0/24 cloud,datacenter,hosting
 64.252.101.0/24 cloud,datacenter,hosting
@@ -132761,6 +132785,7 @@
 72.62.197.17/32 anonymity-network,tor,tor-middle
 72.62.62.158/32 anonymity-network,tor,tor-middle
 72.62.90.136/32 anonymity-network,tor,tor-guard
+72.69.85.108/32 anonymity-network,tor,tor-middle
 73.101.116.198/32 anonymity-network,tor,tor-guard
 73.124.58.161/32 anonymity-network,tor,tor-middle
 73.154.10.113/32 anonymity-network,tor,tor-middle
@@ -135598,18 +135623,15 @@
 77.173.122.95/32 anonymity-network,tor,tor-guard
 77.174.126.101/32 anonymity-network,tor,tor-guard
 77.174.164.37/32 anonymity-network,tor,tor-guard
-77.188.132.76/32 anonymity-network,tor,tor-middle
 77.189.217.239/32 anonymity-network,tor,tor-middle
 77.195.139.55/32 anonymity-network,tor,tor-middle
 77.20.3.30/32 anonymity-network,tor,tor-middle
 77.216.181.143/32 anonymity-network,tor,tor-middle
 77.222.136.0/24 bgp_announced,bgp_only,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,viasat
-77.223.16.54/32 anonymity-network,tor,tor-middle
 77.223.215.105/32 anonymity-network,tor,tor-middle
 77.234.125.150/32 anonymity-network,tor,tor-guard
 77.237.246.219/32 anonymity-network,tor,tor-middle
 77.27.62.52/32 anonymity-network,tor,tor-guard
-77.3.169.38/32 anonymity-network,tor,tor-middle
 77.33.128.196/32 anonymity-network,tor,tor-middle
 77.37.54.131/32 anonymity-network,tor,tor-middle
 77.42.93.54/32 anonymity-network,tor,tor-middle
@@ -135622,7 +135644,6 @@
 77.48.28.237/32 anonymity-network,tor,tor-exit
 77.48.28.240/32 anonymity-network,tor,tor-guard
 77.49.190.0/32 anonymity-network,tor,tor-middle
-77.68.100.49/32 anonymity-network,tor,tor-middle
 77.68.111.120/32 anonymity-network,tor,tor-guard
 77.68.20.86/32 anonymity-network,tor,tor-guard
 77.68.54.210/32 anonymity-network,tor,tor-guard
@@ -135701,7 +135722,6 @@
 78.31.64.182/32 anonymity-network,tor,tor-middle
 78.31.64.196/32 anonymity-network,tor,tor-guard
 78.34.143.107/32 anonymity-network,tor,tor-middle
-78.34.190.188/32 anonymity-network,tor,tor-middle
 78.41.224.0/21 anuvu,bgp_announced,bgp_only,mixed_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_service_provider
 78.42.181.189/32 anonymity-network,tor,tor-guard
 78.42.200.34/32 anonymity-network,tor,tor-middle
@@ -135715,7 +135735,7 @@
 78.47.14.99/32 anonymity-network,tor,tor-middle
 78.47.173.76/32 bot,crawler,monitoring
 78.47.98.55/32 bot,crawler,monitoring
-78.48.63.14/32 anonymity-network,tor,tor-middle
+78.54.250.59/32 anonymity-network,tor,tor-middle
 78.67.20.226/32 anonymity-network,tor,tor-middle
 78.80.158.218/32 anonymity-network,tor,tor-guard
 78.80.36.112/32 anonymity-network,tor,tor-guard
@@ -135727,7 +135747,7 @@
 79.112.83.174/32 anonymity-network,tor,tor-guard
 79.112.98.54/32 anonymity-network,tor,tor-guard
 79.116.22.135/32 anonymity-network,tor,tor-guard
-79.117.51.56/32 anonymity-network,tor,tor-middle
+79.117.51.56/32 anonymity-network,tor,tor-guard
 79.118.65.194/32 anonymity-network,tor,tor-guard
 79.125.0.0/17 cloud,datacenter,hosting
 79.125.0.0/17 cloud,datacenter,hosting
@@ -135756,13 +135776,13 @@
 79.199.170.81/32 anonymity-network,tor,tor-middle
 79.206.168.127/32 anonymity-network,tor,tor-middle
 79.207.150.176/32 anonymity-network,tor,tor-guard
-79.208.36.52/32 anonymity-network,tor,tor-middle
 79.214.139.50/32 anonymity-network,tor,tor-middle
 79.215.165.219/32 anonymity-network,tor,tor-guard
-79.219.242.24/32 anonymity-network,tor,tor-middle
+79.219.253.37/32 anonymity-network,tor,tor-middle
 79.224.35.141/32 anonymity-network,tor,tor-middle
 79.231.23.182/32 anonymity-network,tor,tor-guard
 79.236.193.180/32 anonymity-network,tor,tor-middle
+79.250.224.201/32 anonymity-network,tor,tor-middle
 79.250.75.254/32 anonymity-network,tor,tor-middle
 79.27.26.235/32 anonymity-network,tor,tor-guard
 79.45.160.44/32 anonymity-network,tor,tor-middle
@@ -135836,7 +135856,7 @@
 8.34.220.0/22 cloud,datacenter,hosting
 8.35.192.0/20 google,internet-platform
 8.35.192.0/21 cloud,datacenter,hosting
-8.39.8.122/32 anonymity-network,tor,tor-middle
+8.39.8.122/32 anonymity-network,tor,tor-guard
 8.42.76.68/32 anonymity-network,tor,tor-middle
 8.5.2.30/32 anonymity-network,tor,tor-guard
 8.8.35.0/24 bgp_announced,bgp_only,leo,origin_asn_expected,prefix_only_in_bgp,rocket_lab,satellite,satellite-internet,spaceport
@@ -135867,9 +135887,8 @@
 80.132.199.22/32 anonymity-network,tor,tor-middle
 80.132.48.111/32 anonymity-network,tor,tor-middle
 80.144.157.5/32 anonymity-network,tor,tor-middle
-80.145.217.149/32 anonymity-network,tor,tor-middle
+80.145.216.69/32 anonymity-network,tor,tor-middle
 80.151.220.220/32 anonymity-network,tor,tor-middle
-80.171.152.179/32 anonymity-network,tor,tor-middle
 80.193.16.46/32 anonymity-network,tor,tor-middle
 80.194.19.11/32 anonymity-network,tor,tor-guard
 80.208.58.219/32 anonymity-network,tor,tor-middle
@@ -135940,6 +135959,7 @@
 81.108.80.123/32 anonymity-network,tor,tor-middle
 81.109.85.125/32 anonymity-network,tor,tor-middle
 81.141.144.204/32 anonymity-network,tor,tor-middle
+81.141.66.165/32 anonymity-network,tor,tor-middle
 81.159.231.218/32 anonymity-network,tor,tor-middle
 81.16.33.42/32 anonymity-network,tor,tor-exit
 81.164.204.205/32 anonymity-network,tor,tor-middle
@@ -135958,6 +135978,7 @@
 81.172.173.32/32 anonymity-network,tor,tor-middle
 81.172.200.169/32 anonymity-network,tor,tor-guard
 81.172.249.85/32 anonymity-network,tor,tor-middle
+81.173.141.54/32 anonymity-network,tor,tor-middle
 81.181.104.22/32 anonymity-network,tor,tor-exit
 81.187.192.71/32 anonymity-network,tor,tor-guard
 81.196.149.147/32 anonymity-network,tor,tor-middle
@@ -136111,7 +136132,9 @@
 81.77.63.180/32 anonymity-network,tor,tor-guard
 81.83.44.219/32 anonymity-network,tor,tor-guard
 81.9.130.0/32 anonymity-network,tor,tor-guard
+81.90.116.110/32 anonymity-network,tor,tor-exit
 81.90.116.150/32 anonymity-network,tor,tor-exit
+81.90.116.60/32 anonymity-network,tor,tor-exit
 82.103.105.0/24 bgp_announced,bgp_only,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,viasat
 82.103.136.16/32 bot,crawler,monitoring
 82.103.139.165/32 bot,crawler,monitoring
@@ -136122,7 +136145,7 @@
 82.117.255.79/32 anonymity-network,tor,tor-guard
 82.118.23.164/32 anonymity-network,tor,tor-guard
 82.118.248.205/32 anonymity-network,tor,tor-exit
-82.135.64.45/32 anonymity-network,tor,tor-middle
+82.135.70.80/32 anonymity-network,tor,tor-middle
 82.139.252.18/32 anonymity-network,tor,tor-middle
 82.144.176.200/32 anonymity-network,tor,tor-middle
 82.149.227.123/32 anonymity-network,tor,tor-middle
@@ -136233,7 +136256,6 @@
 83.119.128.0/18 cloud,datacenter,hosting
 83.119.128.0/18 cloud,datacenter,hosting
 83.134.6.33/32 anonymity-network,tor,tor-guard
-83.135.166.4/32 anonymity-network,tor,tor-middle
 83.136.107.38/32 anonymity-network,tor,tor-guard
 83.136.211.242/32 anonymity-network,tor,tor-guard
 83.138.192.0/18 bgp_announced,bgp_only,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,turksat
@@ -136321,7 +136343,7 @@
 83.76.43.91/32 anonymity-network,tor,tor-middle
 83.77.58.133/32 anonymity-network,tor,tor-guard
 83.82.249.246/32 anonymity-network,tor,tor-guard
-83.9.209.13/32 anonymity-network,tor,tor-middle
+83.9.198.20/32 anonymity-network,tor,tor-middle
 84.1.55.228/32 anonymity-network,tor,tor-guard
 84.115.105.16/32 anonymity-network,tor,tor-guard
 84.12.128.0/18 cloud,datacenter,hosting
@@ -136332,15 +136354,13 @@
 84.12.8.0/21 cloud,datacenter,hosting
 84.13.128.0/18 cloud,datacenter,hosting
 84.13.64.0/18 cloud,datacenter,hosting
-84.137.16.181/32 anonymity-network,tor,tor-middle
+84.137.24.116/32 anonymity-network,tor,tor-middle
 84.139.14.238/32 anonymity-network,tor,tor-middle
 84.139.40.194/32 anonymity-network,tor,tor-guard
 84.149.15.24/32 anonymity-network,tor,tor-guard
-84.158.2.228/32 anonymity-network,tor,tor-middle
 84.16.224.227/32 anonymity-network,tor,tor-exit
 84.168.220.45/32 anonymity-network,tor,tor-guard
 84.172.116.104/32 anonymity-network,tor,tor-guard
-84.173.147.127/32 anonymity-network,tor,tor-middle
 84.185.236.131/32 anonymity-network,tor,tor-guard
 84.19.176.161/32 anonymity-network,tor,tor-guard
 84.19.182.20/32 anonymity-network,tor,tor-exit
@@ -136439,6 +136459,8 @@
 84.39.226.128/32 ad-verification,bot,crawler
 84.39.229.82/32 ad-verification,bot,crawler
 84.39.231.145/32 ad-verification,bot,crawler
+84.46.15.15/32 anonymity-network,tor,tor-middle
+84.46.47.46/32 anonymity-network,tor,tor-middle
 84.46.78.85/32 anonymity-network,tor,tor-guard
 84.46.83.142/32 anonymity-network,tor,tor-middle
 84.50.88.210/32 anonymity-network,tor,tor-guard
@@ -136540,6 +136562,7 @@
 85.155.15.171/32 anonymity-network,tor,tor-exit
 85.155.15.220/32 anonymity-network,tor,tor-exit
 85.158.57.13/32 anonymity-network,tor,tor-middle
+85.16.185.111/32 anonymity-network,tor,tor-middle
 85.17.127.129/32 anonymity-network,tor,tor-guard
 85.17.140.73/32 anonymity-network,tor,tor-middle
 85.17.55.113/32 anonymity-network,tor,tor-guard
@@ -136694,8 +136717,8 @@
 85.239.235.250/32 anonymity-network,tor,tor-middle
 85.24.237.73/32 anonymity-network,tor,tor-middle
 85.24.237.74/32 anonymity-network,tor,tor-middle
+85.240.255.105/32 anonymity-network,tor,tor-guard
 85.246.181.126/32 anonymity-network,tor,tor-guard
-85.253.177.26/32 anonymity-network,tor,tor-exit
 85.29.86.163/32 anonymity-network,tor,tor-middle
 85.30.131.60/32 anonymity-network,tor,tor-guard
 85.50.0.250/32 anonymity-network,tor,tor-middle
@@ -136709,6 +136732,7 @@
 85.92.249.0/24 bgp_announced,bgp_only,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,viasat
 85.93.10.164/32 anonymity-network,tor,tor-middle
 85.93.218.204/32 anonymity-network,tor,tor-exit
+85.94.82.31/32 anonymity-network,tor,tor-middle
 86.105.164.0/22 bgp_announced,bgp_only,geo,origin_asn_expected,prefix_only_in_bgp,rscc,satellite,satellite-internet,satellite_internet
 86.105.4.0/24 bgp_announced,bgp_only,castor_marine,mixed_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_service_provider
 86.106.137.214/32 anonymity-network,tor,tor-middle
@@ -136737,7 +136761,6 @@
 86.124.29.241/32 anonymity-network,tor,tor-middle
 86.128.160.143/32 anonymity-network,tor,tor-middle
 86.140.241.175/32 anonymity-network,tor,tor-middle
-86.150.173.205/32 anonymity-network,tor,tor-middle
 86.171.187.8/32 anonymity-network,tor,tor-guard
 86.172.92.146/32 anonymity-network,tor,tor-middle
 86.174.186.14/32 anonymity-network,tor,tor-guard
@@ -136814,10 +136837,11 @@
 87.120.8.91/32 anonymity-network,tor,tor-guard
 87.121.85.226/32 anonymity-network,tor,tor-guard
 87.122.205.156/32 anonymity-network,tor,tor-middle
-87.122.36.250/32 anonymity-network,tor,tor-middle
+87.122.38.223/32 anonymity-network,tor,tor-middle
 87.123.138.237/32 anonymity-network,tor,tor-middle
 87.142.102.46/32 anonymity-network,tor,tor-middle
-87.162.250.243/32 anonymity-network,tor,tor-middle
+87.162.252.187/32 anonymity-network,tor,tor-middle
+87.170.189.181/32 anonymity-network,tor,tor-middle
 87.176.234.60/32 anonymity-network,tor,tor-middle
 87.212.76.159/32 anonymity-network,tor,tor-middle
 87.223.227.226/32 anonymity-network,tor,tor-middle
@@ -136851,7 +136875,6 @@
 87.76.158.0/24 bgp_announced,bgp_only,castor_marine,mixed_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_service_provider
 87.76.160.102/32 anonymity-network,tor,tor-middle
 87.8.156.247/32 anonymity-network,tor,tor-middle
-87.8.16.90/32 anonymity-network,tor,tor-middle
 87.9.65.46/32 anonymity-network,tor,tor-guard
 87.9.65.46/32 anonymity-network,tor,tor-middle
 87.92.51.218/32 anonymity-network,tor,tor-guard
@@ -136862,7 +136885,7 @@
 88.108.0.0/14 cloud,datacenter,hosting
 88.11.143.203/32 anonymity-network,tor,tor-guard
 88.119.167.62/32 anonymity-network,tor,tor-guard
-88.133.123.218/32 anonymity-network,tor,tor-middle
+88.133.136.97/32 anonymity-network,tor,tor-middle
 88.134.47.5/32 anonymity-network,tor,tor-middle
 88.148.253.198/32 anonymity-network,tor,tor-middle
 88.150.28.241/32 anonymity-network,tor,tor-middle
@@ -136917,7 +136940,7 @@
 88.208.255.42/32 anonymity-network,tor,tor-guard
 88.210.128.0/18 avanti,bgp_announced,bgp_only,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
 88.214.56.223/32 anonymity-network,tor,tor-middle
-88.214.56.86/32 anonymity-network,tor,tor-guard
+88.214.56.86/32 anonymity-network,tor,tor-middle
 88.214.57.188/32 anonymity-network,tor,tor-guard
 88.216.195.5/32 anonymity-network,tor,tor-middle
 88.216.215.15/32 anonymity-network,tor,tor-middle
@@ -137000,7 +137023,7 @@
 89.168.32.0/19 cloud,datacenter,hosting
 89.168.34.94/32 anonymity-network,tor,tor-middle
 89.168.64.0/18 cloud,datacenter,hosting
-89.182.147.102/32 anonymity-network,tor,tor-middle
+89.182.35.208/32 anonymity-network,tor,tor-middle
 89.184.192.251/32 bot,crawler,seo
 89.185.109.216/32 anonymity-network,tor,tor-guard
 89.185.229.37/32 anonymity-network,tor,tor-guard
@@ -137026,8 +137049,9 @@
 89.223.23.247/32 bot,crawler,seo
 89.231.102.37/32 anonymity-network,tor,tor-guard
 89.234.157.254/32 anonymity-network,tor,tor-exit
-89.246.48.58/32 anonymity-network,tor,tor-middle
-89.247.27.162/32 anonymity-network,tor,tor-middle
+89.246.103.249/32 anonymity-network,tor,tor-middle
+89.246.50.226/32 anonymity-network,tor,tor-middle
+89.247.27.217/32 anonymity-network,tor,tor-middle
 89.247.3.202/32 anonymity-network,tor,tor-middle
 89.25.152.215/32 anonymity-network,tor,tor-guard
 89.252.134.0/24 bgp_announced,bgp_only,gazprom_space_systems,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
@@ -138309,7 +138333,7 @@
 9.170.55.0/24 bgp_not_announced,geoip_valid,leo,planned_not_announced,pop_present,prefix_only_in_geofeed,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
 9.170.56.0/23 bgp_announced,bgp_only,leo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,spacex
 9.170.56.0/24 bgp_not_announced,geoip_valid,leo,planned_not_announced,pop_present,prefix_only_in_geofeed,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
-9.170.57.0/24 bgp_not_announced,geoip_valid,leo,planned_not_announced,pop_present,prefix_only_in_geofeed,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
+9.170.57.0/24 announced,bgp_announced,geoip_valid,leo,origin_asn_expected,pop_present,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
 9.170.58.0/23 bgp_announced,bgp_only,leo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,spacex
 9.170.58.0/24 bgp_not_announced,geoip_valid,leo,planned_not_announced,pop_present,prefix_only_in_geofeed,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
 9.170.59.0/24 bgp_not_announced,geoip_valid,leo,planned_not_announced,pop_present,prefix_only_in_geofeed,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
@@ -138317,7 +138341,7 @@
 9.170.6.0/24 bgp_not_announced,geoip_valid,leo,planned_not_announced,pop_present,prefix_only_in_geofeed,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
 9.170.60.0/23 bgp_announced,bgp_only,leo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,spacex
 9.170.60.0/24 bgp_not_announced,geoip_valid,leo,planned_not_announced,pop_present,prefix_only_in_geofeed,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
-9.170.61.0/24 bgp_not_announced,geoip_valid,leo,planned_not_announced,pop_present,prefix_only_in_geofeed,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
+9.170.61.0/24 announced,bgp_announced,geoip_valid,leo,origin_asn_expected,pop_present,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
 9.170.62.0/23 bgp_announced,bgp_only,leo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,spacex
 9.170.62.0/24 bgp_not_announced,geoip_valid,leo,planned_not_announced,pop_present,prefix_only_in_geofeed,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
 9.170.63.0/24 bgp_not_announced,geoip_valid,leo,planned_not_announced,pop_present,prefix_only_in_geofeed,ptr_missing,satellite,satellite-internet,satellite_internet,spacex
@@ -139017,6 +139041,8 @@
 91.108.56.0/22 bot,crawler,social
 91.108.8.0/21 bot,crawler,social
 91.11.167.27/32 anonymity-network,tor,tor-middle
+91.11.173.26/32 anonymity-network,tor,tor-middle
+91.12.185.59/32 anonymity-network,tor,tor-middle
 91.132.144.59/32 anonymity-network,tor,tor-exit
 91.132.146.135/32 anonymity-network,tor,tor-middle
 91.132.146.190/32 anonymity-network,tor,tor-guard
@@ -139070,7 +139096,6 @@
 91.196.82.247/32 anonymity-network,tor,tor-middle
 91.197.234.0/23 bentley_walker,bgp_announced,bgp_only,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
 91.2.197.27/32 anonymity-network,tor,tor-middle
-91.2.63.223/32 anonymity-network,tor,tor-middle
 91.200.100.207/32 anonymity-network,tor,tor-middle
 91.200.101.217/32 anonymity-network,tor,tor-guard
 91.201.199.0/24 bgp_announced,bgp_only,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,viasat
@@ -139231,12 +139256,12 @@
 92.114.81.18/32 ad-verification,bot,crawler
 92.114.81.22/32 ad-verification,bot,crawler
 92.116.125.242/32 anonymity-network,tor,tor-middle
-92.116.235.191/32 anonymity-network,tor,tor-middle
-92.116.235.62/32 anonymity-network,tor,tor-middle
-92.117.142.236/32 anonymity-network,tor,tor-middle
+92.116.232.143/32 anonymity-network,tor,tor-middle
+92.116.235.230/32 anonymity-network,tor,tor-middle
+92.117.140.196/32 anonymity-network,tor,tor-middle
 92.117.21.241/32 anonymity-network,tor,tor-middle
-92.117.21.40/32 anonymity-network,tor,tor-middle
-92.117.244.34/32 anonymity-network,tor,tor-middle
+92.117.23.8/32 anonymity-network,tor,tor-middle
+92.117.246.34/32 anonymity-network,tor,tor-middle
 92.118.127.18/32 anonymity-network,tor,tor-middle
 92.118.208.185/32 bot,crawler,seo
 92.118.39.123/32 anonymity-network,tor,tor-exit
@@ -139376,6 +139401,8 @@
 93.123.12.112/32 anonymity-network,tor,tor-exit
 93.127.143.163/32 anonymity-network,tor,tor-exit
 93.127.158.254/32 anonymity-network,tor,tor-middle
+93.133.141.25/32 anonymity-network,tor,tor-middle
+93.133.37.205/32 anonymity-network,tor,tor-middle
 93.149.216.148/32 anonymity-network,tor,tor-guard
 93.154.128.99/32 anonymity-network,tor,tor-guard
 93.157.192.0/21 bgp_announced,bgp_only,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,telesat
@@ -139429,13 +139456,13 @@
 93.183.229.0/24 bgp_announced,bgp_only,geo_or_hybrid_satellite,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet,viasat
 93.185.165.225/32 anonymity-network,tor,tor-guard
 93.185.165.76/32 anonymity-network,tor,tor-middle
-93.185.165.80/32 anonymity-network,tor,tor-middle
+93.185.165.80/32 anonymity-network,tor,tor-guard
 93.185.245.1/32 anonymity-network,tor,tor-middle
 93.185.97.203/32 anonymity-network,tor,tor-guard
+93.198.247.11/32 anonymity-network,tor,tor-middle
 93.200.2.149/32 anonymity-network,tor,tor-guard
 93.201.156.186/32 anonymity-network,tor,tor-middle
-93.206.232.89/32 anonymity-network,tor,tor-middle
-93.207.37.204/32 anonymity-network,tor,tor-middle
+93.207.46.170/32 anonymity-network,tor,tor-middle
 93.220.100.135/32 anonymity-network,tor,tor-middle
 93.220.102.19/32 anonymity-network,tor,tor-middle
 93.245.36.217/32 anonymity-network,tor,tor-middle
@@ -139970,7 +139997,8 @@
 94.75.211.74/32 bot,crawler,monitoring
 95.108.0.0/16 bot,crawler,search
 95.108.110.178/32 anonymity-network,tor,tor-guard
-95.114.225.206/32 anonymity-network,tor,tor-middle
+95.112.81.126/32 anonymity-network,tor,tor-middle
+95.114.228.202/32 anonymity-network,tor,tor-middle
 95.128.43.164/32 anonymity-network,tor,tor-exit
 95.133.156.11/32 anonymity-network,tor,tor-exit
 95.133.156.12/32 anonymity-network,tor,tor-exit
@@ -140140,6 +140168,7 @@
 95.217.162.68/32 anonymity-network,tor,tor-guard
 95.217.2.206/32 anonymity-network,tor,tor-middle
 95.217.235.222/32 anonymity-network,tor,tor-middle
+95.248.172.111/32 anonymity-network,tor,tor-middle
 95.40.0.0/15 cloud,datacenter,hosting
 95.40.0.0/15 cloud,datacenter,hosting
 95.40.214.128/25 cloud,datacenter,hosting
@@ -140489,7 +140518,6 @@
 97.73.92.0/22 bgp_announced,bgp_only,echostar,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
 97.73.94.0/23 bgp_announced,bgp_only,echostar,geo,origin_asn_expected,prefix_only_in_bgp,satellite,satellite-internet,satellite_internet
 97.80.72.48/32 anonymity-network,tor,tor-middle
-97.83.186.223/32 anonymity-network,tor,tor-middle
 97.98.27.66/32 anonymity-network,tor,tor-guard
 98.114.170.36/32 anonymity-network,tor,tor-middle
 98.115.87.163/32 anonymity-network,tor,tor-middle
