@@ -1,16 +1,16 @@
-# IP Knowledge Layer data-20270101-073229Z
+# IP Knowledge Layer data-20270101-202324Z
 
-Automated data release generated at `2027-01-01T07:32:29Z`.
+Automated data release generated at `2027-01-01T20:23:24Z`.
 
-GitHub Release: [data-20270101-073229Z](https://github.com/ipanalytics/IP-Knowledge-Layer/releases/tag/data-20270101-073229Z)
+GitHub Release: [data-20270101-202324Z](https://github.com/ipanalytics/IP-Knowledge-Layer/releases/tag/data-20270101-202324Z)
 
 ## Highlights
 
-- 134,737 normalized knowledge records
-- 134,737 prefix records
+- 142,548 normalized knowledge records
+- 142,548 prefix records
 - 0 ASN signals
-- 11 sources
-- 2 collector errors
+- 12 sources
+- 1 collector errors
 
 ## Files To Pull
 
@@ -44,9 +44,9 @@ curl -fsSLO "$BASE/cidr-tags.txt"
 
 | Layer | Records |
 |---|---:|
-| `hosting-cloud` | 89,250 |
-| `satellite-internet` | 25,037 |
-| `anonymity` | 11,700 |
+| `hosting-cloud` | 97,059 |
+| `satellite-internet` | 25,025 |
+| `anonymity` | 11,714 |
 | `crawler-bot` | 8,750 |
 
 ## Top Providers
@@ -54,25 +54,26 @@ curl -fsSLO "$BASE/cidr-tags.txt"
 | Provider | Records |
 |---|---:|
 | Azure | 68,668 |
-| AWS | 18,039 |
-| starlink | 16,258 |
-| Tor | 11,700 |
+| AWS | 18,037 |
+| starlink | 16,251 |
+| Tor | 11,714 |
+| GitHub | 7,811 |
 | viasat | 5,050 |
 | Amazon | 3,131 |
 | The Trade Desk | 2,615 |
 | Oracle Cloud | 1,180 |
 | Google Cloud | 1,169 |
-| turksat | 982 |
 
 ## Sources
 
 | Source | Records |
 |---|---:|
 | `azure` | 68,668 |
-| `sat-geoip` | 25,037 |
-| `aws` | 18,039 |
-| `tor-radar` | 11,700 |
+| `sat-geoip` | 25,025 |
+| `aws` | 18,037 |
+| `tor-radar` | 11,714 |
 | `crawler-scope` | 8,750 |
+| `github-meta` | 7,811 |
 | `oracle-cloud` | 1,180 |
 | `gcp-cloud` | 1,169 |
 | `gcp-goog` | 148 |
@@ -84,7 +85,6 @@ curl -fsSLO "$BASE/cidr-tags.txt"
 
 | Collector | Error |
 |---|---|
-| `collect_github` | `HTTP Error 403: rate limit exceeded` |
 | `collect_vpn_asn` | `local VPN ASN summary not found; skipped in standalone runs` |
 
 ## Notes
